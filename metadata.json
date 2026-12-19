@@ -1,0 +1,6 @@
+{
+  "name": "Highway Runner",
+  "description": "A fast-paced 3-lane 2D highway runner arcade game with car and bike modes, coin collection, speed progression, screen shake, sound effects, and local high-score saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
